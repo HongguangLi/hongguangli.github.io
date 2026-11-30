@@ -4,6 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>hongguang-li ~ terminal</title>
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg"/>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -274,98 +275,6 @@
     ul.tl li b { font-weight: 600; }
     ul.tl li a { color: var(--accent); }
 
-    /* NVIDIA Agentic AI stack */
-        .stack {
-      margin-top: 16px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      align-items: start;
-    }
-    .stack .lay {
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      background: var(--panel);
-      overflow: hidden;
-    }
-    .stack .lay-h {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 14px;
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      background: var(--accent-bg);
-      border-bottom: 1px solid var(--line);
-    }
-    .stack .lay-h.m { background: #ecfdf5; }
-    .stack .lay-h .tag {
-      padding: 2px 8px;
-      border-radius: 4px;
-      font-size: 9.5px;
-      color: #fff;
-      background: var(--accent);
-    }
-    .stack .lay-h .tag.m { background: var(--green); }
-    .stack .lay-h span.lbl { color: var(--muted); letter-spacing: 0.04em; font-size: 11px; }
-    .stack .row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 12px;
-    }
-    .stack .row + .row { border-top: 1px solid var(--line); }
-    .stack .row-label {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--fg);
-      width: 104px;
-      flex-shrink: 0;
-    }
-    .stack .row-label .dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      flex: none;
-    }
-    .stack .row-label.o .dot { background: var(--amber); }
-    .stack .row-label.e .dot { background: var(--green); }
-    .stack .row-label.t .dot { background: var(--cyan); }
-    .stack .row-label.i .dot { background: var(--magenta); }
-    .stack .row-label.r .dot { background: var(--red); }
-    .stack .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .stack .chip {
-      padding: 3px 9px;
-      font-size: 11.5px;
-      color: var(--fg);
-      background: var(--bg);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      transition: border-color .15s ease, color .15s ease;
-    }
-    .stack a.chip {
-      text-decoration: none;
-      transition: border-color .15s ease, color .15s ease;
-    }
-    .stack a.chip:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .stack .chip .git {
-      margin-left: 3px;
-      font-size: 9px;
-      color: var(--faint);
-    }
-
 /* rows (experience / education / patents) */
     .rows { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
     .rows .r {
@@ -480,7 +389,6 @@
       .stats { grid-template-columns: repeat(2, 1fr); }
       .rows .r { grid-template-columns: 1fr; }
       .rows .t { border-right: none; border-bottom: 1px solid var(--line); }
-      .stack { grid-template-columns: 1fr; }
       .foot { grid-template-columns: 1fr; gap: 24px; }
     }
   </style>
@@ -518,7 +426,7 @@
         <span>CIPS LLM Special Committee</span>
       </div>
       <div class="stats">
-        <div class="stat"><b>12</b><span>Papers</span></div>
+        <div class="stat"><b>13</b><span>Papers</span></div>
         <div class="stat"><b>200+</b><span>Citations</span></div>
         <div class="stat"><b>7</b><span>Patents</span></div>
         <div class="stat"><b>7+</b><span>Years</span></div>
@@ -556,7 +464,7 @@
   <section id="profile">
     <div class="sec-head"><span class="no">01</span><h2>Profile</h2></div>
     <p class="para">
-      I drive <b>Agentic AI ecosystem &amp; technology partnerships at NVIDIA</b> — helping partners build, observe, and evaluate agents on NVIDIA's stack. Before that I built and headed LLM teams at Qifu Technology and JF SmartInvest — where financial agents consumed <b>600B+ tokens</b> — and shipped conversational AI serving <b>650M+ users globally</b> at Microsoft Xiaoice. Backed by <b>10+ papers at top NLP venues</b>, <b>7 granted invention patents</b>, and the CIPS LLM Special Committee.
+      I drive <b>Agentic AI ecosystem &amp; technology partnerships at NVIDIA</b> as Senior DevRel Manager — helping partners (Dify, LangChain, MemTensor, EverMind, etc.) build, observe, and evaluate agents on NVIDIA's stack. Before that I built and headed LLM teams at Qifu Technology and JF SmartInvest — where financial agents consumed <b>600B+ tokens</b> — and shipped conversational AI serving <b>650M+ users globally</b> at Microsoft Xiaoice. Backed by <b>10+ papers at top NLP venues</b>, <b>7 granted invention patents</b>, and the CIPS LLM Special Committee.
     </p>
   </section>
 
@@ -564,57 +472,7 @@
   <section id="achievements">
     <div class="sec-head"><span class="no">02</span><h2>Key Project Achievements</h2></div>
     <ul class="tl">
-      <li><b>NVIDIA – MemT-1.0-Pro:</b> Co-developed <b>MemT-1.0-Pro</b> with MemTensor（记忆张量） in 2026, a memory-native LLM built on NVIDIA Nemotron (554B total / 59B active parameters). Trained for 20,000 GPU-hours on a 1,000-GPU cluster with Megatron Core, with GPU-level optimizations including data prefetching, pipeline synchronization, DeepEP fused indexing, a fused ReLU² MoE kernel (60–74 GB lower peak GPU memory), and a PP2 pipeline-parallel layout; achieved SOTA among parametric-memory models on BEAM-1M and MemoryAgentBench.
-        <div class="stack">
-          <div class="lay">
-            <div class="lay-h"><span class="tag">Agent</span><span class="lbl">Application Layer</span></div>
-            <div class="row">
-              <div class="row-label"><span class="dot"></span>Agent Build</div>
-              <div class="chips">
-                <a class="chip" href="https://github.com/NVIDIA/NemoClaw" target="_blank" rel="noopener">NeMoClaw<span class="git">↗</span></a>
-                <a class="chip" href="https://github.com/NVIDIA/OpenShell" target="_blank" rel="noopener">OpenShell<span class="git">↗</span></a>
-                <a class="chip" href="https://github.com/NVIDIA/SkillSpector" target="_blank" rel="noopener">Skillspector<span class="git">↗</span></a>
-              </div>
-            </div>
-            <div class="row">
-              <div class="row-label o"><span class="dot"></span>Agent Observation</div>
-              <div class="chips">
-                <a class="chip" href="https://github.com/NVIDIA/NeMo-Relay" target="_blank" rel="noopener">NeMo Relay<span class="git">↗</span></a>
-                <a class="chip" href="https://github.com/HongguangLi/agenttap" target="_blank" rel="noopener">AgentTap<span class="git">↗</span></a>
-              </div>
-            </div>
-            <div class="row">
-              <div class="row-label e"><span class="dot"></span>Agent Evaluation</div>
-              <div class="chips">
-                <a class="chip" href="https://github.com/NVIDIA-NeMo/gym" target="_blank" rel="noopener">NeMo Gym<span class="git">↗</span></a>
-              </div>
-            </div>
-          </div>
-          <div class="lay">
-            <div class="lay-h"><span class="tag m">Model</span><span class="lbl">Model Layer · Foundation</span></div>
-            <div class="row">
-              <div class="row-label t"><span class="dot"></span>Training</div>
-              <div class="chips">
-                <a class="chip" href="https://github.com/NVIDIA-NeMo/Automodel" target="_blank" rel="noopener">NeMo AutoModel<span class="git">↗</span></a>
-                <a class="chip" href="https://github.com/NVIDIA-NeMo/RL" target="_blank" rel="noopener">NeMo RL<span class="git">↗</span></a>
-              </div>
-            </div>
-            <div class="row">
-              <div class="row-label i"><span class="dot"></span>Inference</div>
-              <div class="chips">
-                <a class="chip" href="https://github.com/ai-dynamo/dynamo" target="_blank" rel="noopener">Dynamo<span class="git">↗</span></a>
-              </div>
-            </div>
-            <div class="row">
-              <div class="row-label r"><span class="dot"></span>Retrieval</div>
-              <div class="chips">
-                <a class="chip" href="https://cgc.chancloud.com/container/bge-m3" target="_blank" rel="noopener">BGE-M3<span class="git">↗</span></a>
-                <a class="chip" href="https://cgc.chancloud.com/container/bge-reranker-v2-m3" target="_blank" rel="noopener">BGE Reranker v2 M3<span class="git">↗</span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
+      <li><b>NVIDIA – MemT-1.0-Pro:</b> Co-developed <b>MemT-1.0-Pro</b> with MemTensor（记忆张量） in 2026, a memory-native LLM built on NVIDIA Nemotron 3 Ultra with 554B total / 59B active parameters (<a href="https://huggingface.co/MemTensor/MemT-1.0-Pro" target="_blank" rel="noopener">Hugging Face</a>, <a href="https://arxiv.org/abs/2610.26825" target="_blank" rel="noopener">arXiv:2610.26825</a>). Long-running agents cannot keep re-reading an ever-growing history, so it moves memory from external text stores into the model itself as a capability the model learns. Trained for 20,000 GPU-hours on a 1,000-GPU cluster with Megatron Core, with GPU-level optimizations including data prefetching, pipeline synchronization, DeepEP fused indexing, a fused ReLU² MoE kernel (60–74 GB lower peak GPU memory), and a PP2 pipeline-parallel layout. Ranked #1 among parametric-memory methods across 11 memory benchmarks: average score 53.08 vs. 38.08 for the strongest baseline Temp-LoRA (+15.0), BEAM-1M 41.80 vs. 32.32, and MemoryAgentBench 23.87 vs. 11.98.</li>
       <li><b>Qifu Technology – QifuGPT-Chat:</b> Delivered product-level financial LLM in collections QifuGPT-Chat (0.6B~14B) with SFT and On-Policy Distillation with 10%+ performance improvements (77% → 89%) vs online baseline.</li>
       <li><b>JF SmartInvest – FinSphere:</b> Built Meta learning RL-based investment advisory agent <a href="https://jzai.techgp.cn/jzdmx-beat/#/chat" target="_blank">FinSphere（九方灵犀）</a> in 2025; surpassed major players (e.g., 60% win rate vs East Money agent（东方财富-妙想）; 65% win rate vs iWencai（同花顺-问财）).</li>
       <li><b>Microsoft Xiaoice – COMEDY / XiaobingKnows:</b> Built COMEDY from 0→1 in 2023, a memory-enhanced conversational system, co-developed with HKUST(GZ) and launched on the XEVA platform and Xiaoice Island（小冰岛）; Also delivered XiaobingKnows（小冰知道） in 2021, an open-domain QA system using only online search, before ChatGPT's public release.</li>
@@ -656,6 +514,7 @@
   <section id="publications">
     <div class="sec-head"><span class="no">05</span><h2>Publications</h2></div>
     <div class="pubs">
+      <div class="pub"><div>Zhiyu Li, Zeyu Zhang, Linyun Liu, …, <b>Harvey Li</b>, …, Feiyu Xiong (74 authors). <i>MemT-1.0: Towards Memory-Native Evolution.</i> <span class="conf">arXiv 2026</span> (Technical Report, arXiv:2610.26825). <a class="doi" href="https://arxiv.org/abs/2610.26825">[arXiv]</a></div></div>
       <div class="pub"><div>Yiqing Shen, Jingshu Zhang, Feng Chen, Kaiyuan Yan, <b>Hongguang Li</b>. <i>FinSearch: A Temporal-Aware Search Agent Framework for Real-Time Financial Information Retrieval with LLMs.</i> ACM <span class="conf">ICAIF 2025</span> (ACM International Conference on AI in Finance), Corresponding. <a class="doi" href="https://doi.org/10.1145/3768292.3770382">[DOI]</a></div></div>
       <div class="pub"><div>Shijie Han, Jinshu Zhang, YiQing Sheng, Kaiyuan Yang, <b>Hongguang Li</b>. <i>FinSphere, a Real-Time Stock Analysis Agent Powered by Instruction-Tuned LLMs and Domain Tools.</i> <span class="conf">IJCAI 2025</span> Workshop (International Joint Conference on Artificial Intelligence · FinLLM 2025), <span class="oral">Oral</span>, Corresponding. <a class="doi" href="https://finllm.github.io/workshop/#/fcb2025">[DOI]</a></div></div>
       <div class="pub"><div>Changhai Zhou, Shijie Han, Lining Yang, Yuhua Zhou, Xu Cheng, Yibin Wang, <b>Hongguang Li</b>. <i>RankAdaptor: Hierarchical Rank Allocation for Efficient Fine-Tuning Pruned LLMs via Performance Model.</i> <span class="conf">NAACL 2025</span> (Findings of the North American Chapter of the Association for Computational Linguistics), 5781-5795, Corresponding. <a class="doi" href="https://aclanthology.org/2025.findings-naacl.321/">[DOI]</a></div></div>
@@ -698,7 +557,7 @@
         <span>AAAI 2024~2025</span>
         <span>ARR 2024~2026</span>
         <span>ACL 2025~2026</span>
-        <span>ICLR 2025~2026</span>
+        <span>ICLR 2025~2027</span>
         <span>MM 2025~2026</span>
         <span>NeurIPS 2026</span>
       </div>
